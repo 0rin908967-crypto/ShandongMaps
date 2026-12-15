@@ -13,6 +13,10 @@ const router = createRouter({
       path: "/gdMap",
       component: gdMap,
     },
+    {
+      path: "/shandongMap",
+      redirect: "/gdMap",
+    },
 
     {
       path: "/:pathMatch(.*)",

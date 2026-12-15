@@ -60,17 +60,17 @@ export class World extends Mini3d {
   constructor(canvas, assets) {
     super(canvas)
     // 中心坐标
-    this.geoProjectionCenter = [113.280637, 23.125178]
+    this.geoProjectionCenter = [118.187759, 36.376092]
     // 缩放比例
     this.geoProjectionScale = 120
     // 飞线中心
-    this.flyLineCenter = [113.544372, 23.329249]
+    this.flyLineCenter = [117.221211, 36.640013]
     // 地图拉伸高度
     this.depth = 0.5
     this.mapFocusLabelInfo = {
-      name: "广东省",
-      enName: "GUANGDONG PROVINCE",
-      center: [113.280637, 20.625178],
+      name: "山东省",
+      enName: "SHANDONG PROVINCE",
+      center: [118.187759, 33.55],
     }
     // 是否点击
     this.clicked = false
@@ -259,7 +259,7 @@ export class World extends Mini3d {
       "focusMapOpacity"
     )
     this.allBar.map((item, index) => {
-      if (item.userData.name === "广州市") {
+      if (item.userData.name === "济南市") {
         return false
       }
       tl.to(
@@ -897,7 +897,7 @@ export class World extends Mini3d {
     let iconLabel1 = labelStyle03(
       {
         icon: labelIcon,
-        center: [118.280637, 21.625178],
+        center: [121.15, 35.65],
         width: "40px",
         height: "40px",
         reflect: true,
@@ -908,7 +908,7 @@ export class World extends Mini3d {
     let iconLabel2 = labelStyle03(
       {
         icon: labelIcon,
-        center: [106.280637, 25.625178],
+        center: [114.55, 38.05],
         width: "20px",
         height: "20px",
         reflect: false,
