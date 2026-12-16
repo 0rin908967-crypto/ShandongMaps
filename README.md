@@ -10,5 +10,3 @@
 
 [![AUR](https://img.shields.io/badge/license-Apache%20License%202.0-blue.svg)](https://github.com/opendidi/ThreeMaps/blob/main/LICENSE)
 
-## 项目预览图
-<img width="100%" align="center" src="./images/1721032698514.jpg">
